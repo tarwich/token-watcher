@@ -1,0 +1,14 @@
+# Rust / Cargo
+src-tauri/target/
+
+# Tauri generated
+src-tauri/gen/schemas/
+
+# macOS
+.DS_Store
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*~

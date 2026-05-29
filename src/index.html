@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Session Watcher</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="card">
+      <div class="provider" data-key="claude">
+        <div class="head">
+          <span class="name">Claude<span class="plan" id="claude-plan"></span></span>
+          <span class="src" id="claude-src">—</span>
+        </div>
+        <div class="row">
+          <div class="row-label">
+            <span>5-hour</span>
+            <span class="pct" id="claude-short-pct">—</span>
+          </div>
+          <div class="bar"><div class="fill" id="claude-short-fill"></div></div>
+          <div class="meta">resets <span id="claude-short-reset">—</span></div>
+        </div>
+        <div class="row">
+          <div class="row-label">
+            <span>Weekly</span>
+            <span class="pct" id="claude-long-pct">—</span>
+          </div>
+          <div class="bar"><div class="fill" id="claude-long-fill"></div></div>
+          <div class="meta">resets <span id="claude-long-reset">—</span></div>
+        </div>
+      </div>
+
+      <div class="provider" data-key="codex">
+        <div class="head">
+          <span class="name">Codex<span class="plan" id="codex-plan"></span></span>
+          <span class="src" id="codex-src">—</span>
+        </div>
+        <div class="row">
+          <div class="row-label">
+            <span>5-hour</span>
+            <span class="pct" id="codex-short-pct">—</span>
+          </div>
+          <div class="bar"><div class="fill" id="codex-short-fill"></div></div>
+          <div class="meta">resets <span id="codex-short-reset">—</span></div>
+        </div>
+        <div class="row">
+          <div class="row-label">
+            <span>Weekly</span>
+            <span class="pct" id="codex-long-pct">—</span>
+          </div>
+          <div class="bar"><div class="fill" id="codex-long-fill"></div></div>
+          <div class="meta">resets <span id="codex-long-reset">—</span></div>
+        </div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>

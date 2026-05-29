@@ -1,0 +1,174 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  font-family: -apple-system, "SF Pro Text", "Helvetica Neue", sans-serif;
+  background: #1c1c1e;
+  color: #e5e5e7;
+  user-select: none;
+  cursor: default;
+}
+
+.card {
+  padding: 12px 14px;
+}
+
+.provider {
+  margin-bottom: 14px;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+
+.name {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #f2f2f7;
+}
+
+.plan {
+  font-weight: 400;
+  color: #8e8e93;
+  margin-left: 6px;
+  font-size: 11px;
+}
+
+.src {
+  font-size: 10px;
+  color: #636366;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.row {
+  margin-bottom: 8px;
+}
+
+.row-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 11px;
+  color: #c7c7cc;
+  margin-bottom: 4px;
+}
+
+.pct {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: #f2f2f7;
+  font-size: 12px;
+}
+
+.bar {
+  height: 5px;
+  background: #2c2c2e;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  width: 0%;
+  background: #30d158;
+  transition:
+    width 250ms ease,
+    background 250ms ease;
+}
+
+.fill.warn {
+  background: #ff9f0a;
+}
+
+.fill.crit {
+  background: #ff453a;
+}
+
+.meta {
+  font-size: 10px;
+  color: #8e8e93;
+  margin-top: 3px;
+}
+
+.settings {
+  border-top: 1px solid #2c2c2e;
+  padding-top: 8px;
+  margin-top: 4px;
+}
+
+.settings summary {
+  font-size: 11px;
+  color: #c7c7cc;
+  cursor: pointer;
+  list-style: none;
+  padding: 4px 0;
+}
+
+.settings summary::-webkit-details-marker {
+  display: none;
+}
+
+.settings summary::before {
+  content: "▸";
+  display: inline-block;
+  margin-right: 6px;
+  font-size: 9px;
+  transform: translateY(-1px);
+  transition: transform 120ms ease;
+}
+
+.settings[open] summary::before {
+  transform: rotate(90deg) translateX(-1px);
+}
+
+.settings-body {
+  padding-top: 6px;
+}
+
+.settings-body label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11px;
+  color: #c7c7cc;
+  margin-bottom: 6px;
+}
+
+.settings-body select,
+.settings-body input {
+  font: inherit;
+  font-size: 11px;
+  color: #f2f2f7;
+  background: #2c2c2e;
+  border: 1px solid #3a3a3c;
+  border-radius: 5px;
+  padding: 3px 6px;
+  min-width: 110px;
+  font-variant-numeric: tabular-nums;
+}
+
+.settings-body input[type="number"] {
+  width: 80px;
+  min-width: 0;
+  text-align: right;
+}
+
+.hint {
+  font-size: 10px;
+  color: #636366;
+  margin-top: 6px;
+  line-height: 1.35;
+}
